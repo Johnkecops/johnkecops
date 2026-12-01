@@ -49,7 +49,7 @@ Bioinformatician working on immunoinformatics, in silico drug design, in silico 
 2. Our lab is a recipient of the **Anthropic Claude Team Plan for Scientists and Cyber Verification program (2026-now)**
 [![Built with Claude](https://img.shields.io/badge/Built%20with-Claude-blue)]([https://anthropic.com](https://www.anthropic.com/news/life-sciences-verification-program))
 
-3. I'm a recipient of Google Antigravity for Scientist Program (2026-2027)** [![Built with Antigravity](https://img.shields.io/badge/Built%20with-Antigravity-green)]([https://anthropic.com](https://antigravity.google/use-cases/science/))
+3. I'm a recipient of Google Antigravity for Scientist Program (2026-2027) [![Built with Antigravity](https://img.shields.io/badge/Built%20with-Antigravity-green)]([https://anthropic.com](https://antigravity.google/use-cases/science/))
 
 ## Editorial & Professional Development
 
