@@ -46,14 +46,16 @@ Bioinformatician working on immunoinformatics, in silico drug design, in silico 
 1. Editor of Distinction Awards: Author Service Award 2026 from BMC Bioinformatics Journal
 <img width="878" height="620" alt="award-2026" src="https://github.com/user-attachments/assets/a73c9a27-c205-4e87-9a4b-8e56f056783c" />
 
-2. Recognition of World Top 5% Scholar in Computer Science and Information Technology 2026 from Scholarly Index <img width="631" height="446" alt="ScholarlyIndex_2026_SI-b11df561349c5942" src="https://github.com/user-attachments/assets/3ebf83db-84bd-4e53-95d8-016d34c73e06" />
+2. Recognition of World Top 5% Scholar in Computer Science & Information Technology 2026 from Scholarly Index
+
+   <img width="631" height="446" alt="ScholarlyIndex_2026_SI-b11df561349c5942" src="https://github.com/user-attachments/assets/3ebf83db-84bd-4e53-95d8-016d34c73e06" />
 
 
 
-3. Our lab is a recipient of the **Anthropic Claude Team Plan for Scientists (Life Sciences Verification Program) and Cyber Verification program (2026-now)**
+4. Our lab is a recipient of the **Anthropic Claude Team Plan for Scientists (Life Sciences Verification Program) and Cyber Verification program (2026-now)**
 [![Built with Claude](https://img.shields.io/badge/Built%20with-Claude-blue)]([https://anthropic.com](https://www.anthropic.com/news/life-sciences-verification-program))
 
-4. I'm a recipient of Google Antigravity for Scientist Program (2026-2027) [![Built with Antigravity](https://img.shields.io/badge/Built%20with-Antigravity-green)]([https://anthropic.com](https://antigravity.google/use-cases/science/))
+5. I'm a recipient of Google Antigravity for Scientist Program (2026-2027) [![Built with Antigravity](https://img.shields.io/badge/Built%20with-Antigravity-green)]([https://anthropic.com](https://antigravity.google/use-cases/science/))
 
 ## Editorial & Professional Development
 
