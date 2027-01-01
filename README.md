@@ -46,7 +46,8 @@ Bioinformatician working on immunoinformatics, in silico drug design, in silico 
 1. Editor of Distinction Awards: Author Service Award 2026 from BMC Bioinformatics Journal
 <img width="2339" height="1654" alt="award-2026" src="https://github.com/user-attachments/assets/a73c9a27-c205-4e87-9a4b-8e56f056783c" />
 
-2. Recognition of World Top 5% Scholar in Computer Science and Information Technology 2026 from Scholarly Index [ScholarlyIndex_2026_SI-b11df561349c5942.pdf](https://github.com/user-attachments/files/37067119/ScholarlyIndex_2026_SI-b11df561349c5942.pdf)
+2. Recognition of World Top 5% Scholar in Computer Science and Information Technology 2026 from Scholarly Index <img width="841" height="595" alt="ScholarlyIndex_2026_SI-b11df561349c5942" src="https://github.com/user-attachments/assets/3ebf83db-84bd-4e53-95d8-016d34c73e06" />
+
 
 
 3. Our lab is a recipient of the **Anthropic Claude Team Plan for Scientists (Life Sciences Verification Program) and Cyber Verification program (2026-now)**
